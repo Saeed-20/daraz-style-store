@@ -1,4 +1,7 @@
-# My Shayla Bazaar 🛍️
+# Saeed Ka Bazaar 🛍️
+
+**Muhammad Saeed Shah**  
+**Registration number:** FA24-BAI-032
 
 A small Daraz-style e-commerce demo website, built with plain HTML, CSS and JavaScript — no frameworks, no build step.
 
