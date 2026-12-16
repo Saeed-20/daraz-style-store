@@ -220,7 +220,7 @@ function updateCart(){
     const p = PRODUCTS.find(x=>x.id===i.id);
     return `<div class="line"><span>${p.emoji} ${p.name}<br><small style="color:#757575">Qty ${i.qty}</small></span><b>${rs(p.price*i.qty)}</b></div>`;
   }).join("");
-  document.getElementById("cartLines").innerHTML = lines || `<p style="color:#757575;padding:18px 0">Your cart is empty. Add something to get started. 🛍️</p>`;
+  document.getElementById("cartLines").innerHTML = lines || `<p style="color:#757575;padding:18px 0">Your cart is empty. Add something to get started.</p>`;
   document.getElementById("cartTotal").textContent = rs(cart.reduce((s,i)=>s + PRODUCTS.find(x=>x.id===i.id).price*i.qty,0));
 }
 let toastTimer;
